@@ -1,0 +1,16 @@
+[project]
+name = "chatpeek"
+version = "0.1.0"
+description = "Export ChatGPT shared conversations to clean Markdown files."
+requires-python = ">=3.10"
+dependencies = [
+    "requests",
+]
+
+[project.scripts]
+chatpeek = "ChatPeek:main"
+
+[dependency-groups]
+dev = [
+    "mypy",
+]
